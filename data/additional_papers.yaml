@@ -300,3 +300,171 @@
   code: https://github.com/waltstephen/CaPtain
   venue: arXiv
   year: 2026
+- id: survey_ax_2611_18562
+  title: Training Reasoning Models in Simulation to Natively Use Real Robots
+  categories:
+  - model.robot_control
+  paper: https://arxiv.org/abs/2611.18562v2
+  code: https://github.com/mit-han-lab/pear
+  venue: arXiv
+  year: 2026
+- id: survey_ax_2611_34750
+  title: 'SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulators'
+  categories:
+  - model.robot_control
+  - model.perception
+  paper: https://arxiv.org/abs/2611.34750v1
+  code: null
+  venue: arXiv
+  year: 2026
+- id: survey_ax_2611_29377
+  title: 'Contact Harness: Enabling VLM Agents to Perform Contact-Rich Manipulation'
+  categories:
+  - model.robot_control
+  - harness.monitoring_and_recovery
+  paper: https://arxiv.org/abs/2611.29377v1
+  code: https://github.com/NTUMARS/ContactHarness
+  venue: arXiv
+  year: 2026
+- id: survey_ax_2610_09228
+  title: Co-Evolving Robot Orchestrators and Policies through Deployment
+  categories:
+  - model.adaptation
+  - harness.orchestration
+  - data.refinement
+  paper: https://arxiv.org/abs/2610.09228v1
+  code: null
+  venue: arXiv
+  year: 2026
+- id: survey_ax_2611_34675
+  title: 'RoboEvo²: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution'
+  categories:
+  - model.adaptation
+  - harness.skills
+  paper: https://arxiv.org/abs/2611.34675v1
+  code: https://github.com/kaiknower/RoboEvo2
+  venue: arXiv
+  year: 2026
+- id: survey_ax_2611_17394
+  title: 'Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training'
+  categories:
+  - data.collection
+  paper: https://arxiv.org/abs/2611.17394v1
+  code: null
+  venue: arXiv
+  year: 2026
+- id: survey_ax_2610_03615
+  title: 'Bridging Frontier Reasoning and Robot Execution: From Autonomous Demonstration Generation to Dense Language Supervision'
+  categories:
+  - data.collection
+  - data.annotation
+  paper: https://arxiv.org/abs/2610.03615v1
+  code: https://github.com/pearls-lab/2bridge
+  code_partial: true
+  venue: arXiv
+  year: 2026
+- id: survey_ax_2610_40565
+  title: 'Gym-Anything for Robotics: Scaling physical simulations with digital agents'
+  categories:
+  - environment.reconstruction
+  - environment.task_generation
+  - environment.benchmarking
+  paper: https://arxiv.org/abs/2610.40565v1
+  code: https://github.com/gym-anything/robotics
+  venue: arXiv
+  year: 2026
+- id: survey_ax_2611_37676
+  title: Structuring Robotic Harnesses Through Adversarial and Collaborative Play
+  categories:
+  - environment.task_generation
+  - harness.skills
+  paper: https://arxiv.org/abs/2611.37676v1
+  code: null
+  venue: arXiv
+  year: 2026
+- id: survey_ax_2611_37041
+  title: 'RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies'
+  categories:
+  - environment.benchmarking
+  - harness.memory
+  - data.collection
+  paper: https://arxiv.org/abs/2611.37041v1
+  code: null
+  venue: arXiv
+  year: 2026
+- id: survey_ax_2611_08209
+  title: 'RoboARCade: Benchmarking Agentic Robot Control'
+  categories:
+  - environment.benchmarking
+  - harness.skills
+  paper: https://arxiv.org/abs/2611.08209v2
+  code: https://github.com/Satvik1701/RoboARCade
+  venue: arXiv
+  year: 2026
+- id: survey_ax_2611_33390
+  title: 'RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints'
+  categories:
+  - environment.benchmarking
+  paper: https://arxiv.org/abs/2611.33390v1
+  code: https://github.com/mll-lab-nu/RoboARC
+  venue: arXiv
+  year: 2026
+- id: survey_ax_2611_34778
+  title: 'Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents'
+  categories:
+  - harness.layered_systems
+  - harness.monitoring_and_recovery
+  paper: https://arxiv.org/abs/2611.34778v1
+  code: null
+  venue: arXiv
+  year: 2026
+- id: survey_ax_2611_16009
+  title: 'JustRUA: A Controlled Study of GPT-6 Robot-Use Agents'
+  categories:
+  - harness.infrastructure
+  - model.robot_control
+  paper: https://arxiv.org/abs/2611.16009v1
+  code: https://github.com/ZefanW/JustRUA
+  venue: arXiv
+  year: 2026
+- id: survey_ax_2611_31205
+  title: 'ACAP: Asynchronous Coding Agents for Efficient Robot Control'
+  categories:
+  - harness.orchestration
+  paper: https://arxiv.org/abs/2611.31205v1
+  code: null
+  venue: arXiv
+  year: 2026
+- id: survey_ax_2611_22138
+  title: 'RoboTeam: Benchmarking Vision-Based Multi-Agent Control of Many Robot Arms in Real Time'
+  categories:
+  - environment.benchmarking
+  - harness.orchestration
+  paper: https://arxiv.org/abs/2611.22138v2
+  code: https://github.com/changxuanfan/RoboTeam
+  venue: arXiv
+  year: 2026
+- id: survey_ax_2611_16872
+  title: 'ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience'
+  categories:
+  - harness.skills
+  paper: https://arxiv.org/abs/2611.16872v1
+  code: null
+  venue: arXiv
+  year: 2026
+- id: survey_ax_2611_09030
+  title: A Controlled Study of Models, Skills, Feedback, and Curriculum in Agentic Robotics
+  categories:
+  - harness.skills
+  paper: https://arxiv.org/abs/2611.09030v1
+  code: null
+  venue: arXiv
+  year: 2026
+- id: survey_ax_2611_26444
+  title: 'Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation'
+  categories:
+  - environment.benchmarking
+  paper: https://arxiv.org/abs/2611.26444v1
+  code: https://github.com/Mind2Act/Mind2Act_World
+  venue: arXiv
+  year: 2026

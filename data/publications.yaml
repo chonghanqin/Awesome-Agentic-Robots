@@ -1,4 +1,4 @@
-checked_on: '2026-11-24'
+checked_on: '2026-11-30'
 papers:
   adaptation_ax_2212_07398:
     first_public: '2022-12-14'
@@ -2219,3 +2219,148 @@ papers:
     - https://waltstephen.github.io/captain/
     - https://github.com/waltstephen/CaPtain
     - https://github.com/waltstephen/CaPtain-Harness
+  survey_ax_2611_18562:
+    first_public: '2026-11'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2611.18562v1
+    - https://arxiv.org/abs/2611.18562v2
+    - https://github.com/mit-han-lab/pear
+  survey_ax_2611_34750:
+    first_public: '2026-11-26'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2611.34750v1
+    - https://arxiv.org/list/cs.RO/recent?skip=0&show=2000
+    - https://serenos.github.io/solve-website/
+  survey_ax_2611_29377:
+    first_public: '2026-11-24'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2611.29377v1
+    - https://arxiv.org/list/cs.RO/recent?skip=0&show=2000
+    - https://github.com/NTUMARS/ContactHarness
+  survey_ax_2610_09228:
+    first_public: '2026-10'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2610.09228v1
+    - https://xilunzhangrobo.github.io/robo-cop/
+  survey_ax_2611_34675:
+    first_public: '2026-11-26'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2611.34675v1
+    - https://arxiv.org/list/cs.RO/recent?skip=0&show=2000
+    - https://kaiknower.github.io/RoboEvo2/
+    - https://github.com/kaiknower/RoboEvo2
+  survey_ax_2611_17394:
+    first_public: '2026-11'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2611.17394v1
+  survey_ax_2610_03615:
+    first_public: '2026-10'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2610.03615v1
+    - https://pearls-lab.github.io/2bridge/
+    - https://github.com/pearls-lab/2bridge
+  survey_ax_2610_40565:
+    first_public: '2026-10'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2610.40565v1
+    - https://gym-anything.github.io/robotics/
+    - https://github.com/gym-anything/robotics
+  survey_ax_2611_37676:
+    first_public: '2026-11-30'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2611.37676v1
+    - https://arxiv.org/list/cs.RO/recent?skip=0&show=2000
+    - https://rally-robot.github.io/
+  survey_ax_2611_37041:
+    first_public: '2026-11-30'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2611.37041v1
+    - https://arxiv.org/list/cs.RO/recent?skip=0&show=2000
+  survey_ax_2611_08209:
+    first_public: '2026-11'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2611.08209v1
+    - https://arxiv.org/abs/2611.08209v2
+    - https://github.com/Satvik1701/RoboARCade
+  survey_ax_2611_33390:
+    first_public: '2026-11-26'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2611.33390v1
+    - https://arxiv.org/list/cs.RO/recent?skip=0&show=2000
+    - https://github.com/mll-lab-nu/RoboARC
+  survey_ax_2611_34778:
+    first_public: '2026-11-26'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2611.34778v1
+    - https://arxiv.org/list/cs.RO/recent?skip=0&show=2000
+  survey_ax_2611_16009:
+    first_public: '2026-11'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2611.16009v1
+    - https://zefanw.github.io/JustRUA
+    - https://github.com/ZefanW/JustRUA
+  survey_ax_2611_31205:
+    first_public: '2026-11-24'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2611.31205v1
+    - https://arxiv.org/list/cs.RO/recent?skip=0&show=2000
+    - https://projects.zxhezexin.com/acap
+  survey_ax_2611_22138:
+    first_public: '2026-11'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2611.22138v1
+    - https://arxiv.org/abs/2611.22138v2
+    - https://changxuanfan.github.io/RoboTeam/
+    - https://github.com/changxuanfan/RoboTeam
+  survey_ax_2611_16872:
+    first_public: '2026-11'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2611.16872v1
+    - https://acerobotics2025.github.io/ACE-CaP/
+  survey_ax_2611_09030:
+    first_public: '2026-11'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2611.09030v1
+  survey_ax_2611_26444:
+    first_public: '2026-11'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2611.26444v1
+    - https://github.com/Mind2Act/Mind2Act_World
