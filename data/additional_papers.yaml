@@ -291,3 +291,12 @@
   code: https://github.com/zhuqinfeng1999/LEASH
   venue: arXiv
   year: 2026
+- id: survey_ax_2610_40799
+  title: 'CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents'
+  categories:
+  - model.training
+  - harness.infrastructure
+  paper: https://arxiv.org/abs/2610.40799v1
+  code: https://github.com/waltstephen/CaPtain
+  venue: arXiv
+  year: 2026

@@ -2210,3 +2210,12 @@ papers:
     - https://info.arxiv.org/help/availability.html
     - https://zhuqinfeng1999.github.io/LEASH/
     - https://github.com/zhuqinfeng1999/LEASH
+  survey_ax_2610_40799:
+    first_public: '2026-10'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2610.40799v1
+    - https://waltstephen.github.io/captain/
+    - https://github.com/waltstephen/CaPtain
+    - https://github.com/waltstephen/CaPtain-Harness
