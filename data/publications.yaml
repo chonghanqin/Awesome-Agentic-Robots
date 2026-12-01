@@ -2364,3 +2364,13 @@ papers:
     sources:
     - https://arxiv.org/abs/2611.26444v1
     - https://github.com/Mind2Act/Mind2Act_World
+  survey_ax_2611_31098:
+    first_public: '2026-11-24'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2611.31098v1
+    - https://arxiv.org/abs/2611.31098v2
+    - https://arxiv.org/list/cs.RO/recent?skip=0&show=2000
+    - https://real2worlds2real.github.io/
+    - https://github.com/real2worlds2real/real2worlds2real

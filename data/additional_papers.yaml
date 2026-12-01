@@ -468,3 +468,12 @@
   code: https://github.com/Mind2Act/Mind2Act_World
   venue: arXiv
   year: 2026
+- id: survey_ax_2611_31098
+  title: 'Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation'
+  categories:
+  - environment.reconstruction
+  paper: https://arxiv.org/abs/2611.31098v2
+  code: https://github.com/real2worlds2real/real2worlds2real
+  code_partial: true
+  venue: arXiv
+  year: 2026
