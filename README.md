@@ -33,13 +33,16 @@ Agentic robots use foundation models to guide robot execution and learning. We o
 <p align="center">
   <a href="assets/figures/relation.png"><img src="https://raw.githubusercontent.com/chonghanqin/Awesome-Agentic-Robots/main/assets/figures/relation.webp?v=b19b4e0f0d54" alt="How Model, Data, Environment, and Harness work together in a drawer retrieval task" width="100%"></a>
 </p>
+<p align="center"><sub>How the four domains work together as a robot opens a drawer and retrieves a block.</sub></p>
+
+## Taxonomy
+
+The taxonomy groups research by the function the agent performs. Use the category links below to jump to the corresponding paper lists.
 
 <p align="center">
   <a href="assets/figures/taxonomy.png"><img src="https://raw.githubusercontent.com/chonghanqin/Awesome-Agentic-Robots/main/assets/figures/taxonomy.webp?v=0765a4bed0c4" alt="Taxonomy and literature landscape of agentic robots" width="100%"></a>
 </p>
-<p align="center"><sub>Four functional domains and seventeen non-exclusive categories organize the literature on agentic robots.</sub></p>
-
-## Taxonomy
+<p align="center"><sub>Representative works across four domains and 17 non-exclusive categories.</sub></p>
 
 <table width="100%">
 <thead><tr>
