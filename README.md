@@ -22,16 +22,20 @@
 </p>
 
 <p align="center">
-  <a href="assets/figures/mountain.png"><img src="https://raw.githubusercontent.com/chonghanqin/Awesome-Agentic-Robots/main/assets/figures/mountain.webp?v=dba259515e8c" alt="From robot policies to agentic robots" width="100%"></a>
+  <a href="assets/figures/mountain.png"><img src="https://raw.githubusercontent.com/chonghanqin/Awesome-Agentic-Robots/main/assets/figures/mountain.webp?v=6d877693246e" alt="From robot policies to agentic robots" width="100%"></a>
 </p>
-<p align="center"><sub>From task-specific policies to VLA models, world models, and agentic robot systems.</sub></p>
+<p align="center"><sub>From task-specific robot policies to agentic robots.</sub></p>
 
 ## Overview
 
 Agentic robots use foundation models to guide robot execution and learning. We organize this work around **Model**, **Data**, **Environment**, and **Harness**, connecting model decisions, data pipelines, environments, and the orchestration of robot capabilities.
 
 <p align="center">
-  <a href="assets/figures/taxonomy.png"><img src="https://raw.githubusercontent.com/chonghanqin/Awesome-Agentic-Robots/main/assets/figures/taxonomy.webp?v=774f92470310" alt="Taxonomy and literature landscape of agentic robots" width="100%"></a>
+  <a href="assets/figures/relation.png"><img src="https://raw.githubusercontent.com/chonghanqin/Awesome-Agentic-Robots/main/assets/figures/relation.webp?v=b19b4e0f0d54" alt="How Model, Data, Environment, and Harness work together in a drawer retrieval task" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="assets/figures/taxonomy.png"><img src="https://raw.githubusercontent.com/chonghanqin/Awesome-Agentic-Robots/main/assets/figures/taxonomy.webp?v=0765a4bed0c4" alt="Taxonomy and literature landscape of agentic robots" width="100%"></a>
 </p>
 <p align="center"><sub>Four functional domains and seventeen non-exclusive categories organize the literature on agentic robots.</sub></p>
 
@@ -63,7 +67,7 @@ Dates show the earliest verified public release; revisions do not reset them. Ea
 <details open>
 <summary>Model overview figure</summary>
 
-<p><a href="assets/figures/model.png"><img src="https://raw.githubusercontent.com/chonghanqin/Awesome-Agentic-Robots/main/assets/figures/model.webp?v=75b6641c5bc1" alt="Model in agentic robotics" width="100%"></a></p>
+<p><a href="assets/figures/model.png"><img src="https://raw.githubusercontent.com/chonghanqin/Awesome-Agentic-Robots/main/assets/figures/model.webp?v=4d3165d62f2c" alt="Model in agentic robotics" width="100%"></a></p>
 
 </details>
 
@@ -275,7 +279,7 @@ Dates show the earliest verified public release; revisions do not reset them. Ea
 <details open>
 <summary>Data overview figure</summary>
 
-<p><a href="assets/figures/data.png"><img src="https://raw.githubusercontent.com/chonghanqin/Awesome-Agentic-Robots/main/assets/figures/data.webp?v=d8c9294e9785" alt="Data in agentic robotics" width="100%"></a></p>
+<p><a href="assets/figures/data.png"><img src="https://raw.githubusercontent.com/chonghanqin/Awesome-Agentic-Robots/main/assets/figures/data.webp?v=9cf355efe4ca" alt="Data in agentic robotics" width="100%"></a></p>
 
 </details>
 
@@ -378,7 +382,7 @@ Dates show the earliest verified public release; revisions do not reset them. Ea
 <details open>
 <summary>Environment overview figure</summary>
 
-<p><a href="assets/figures/environment.png"><img src="https://raw.githubusercontent.com/chonghanqin/Awesome-Agentic-Robots/main/assets/figures/environment.webp?v=3d56489cdc21" alt="Environment in agentic robotics" width="100%"></a></p>
+<p><a href="assets/figures/environment.png"><img src="https://raw.githubusercontent.com/chonghanqin/Awesome-Agentic-Robots/main/assets/figures/environment.webp?v=da1b18eeb18e" alt="Environment in agentic robotics" width="100%"></a></p>
 
 </details>
 
@@ -528,7 +532,7 @@ Dates show the earliest verified public release; revisions do not reset them. Ea
 <details open>
 <summary>Harness overview figure</summary>
 
-<p><a href="assets/figures/harness.png"><img src="https://raw.githubusercontent.com/chonghanqin/Awesome-Agentic-Robots/main/assets/figures/harness.webp?v=4b934143b109" alt="Harness in agentic robotics" width="100%"></a></p>
+<p><a href="assets/figures/harness.png"><img src="https://raw.githubusercontent.com/chonghanqin/Awesome-Agentic-Robots/main/assets/figures/harness.webp?v=dcd36c3a5d75" alt="Harness in agentic robotics" width="100%"></a></p>
 
 </details>
 
