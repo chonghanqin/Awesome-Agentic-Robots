@@ -8,3 +8,6 @@ __pycache__/
 
 # Local source figures; PNGs are used in the README
 /assets/figures/*.pdf
+
+# Local manuscript sync tool
+/scripts/sync_from_overleaf.py

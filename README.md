@@ -28,7 +28,7 @@
 
 ## News
 
-- **Dec 3, 2026** · Updated to [v2](https://arxiv.org/abs/2610.20442v2) which covers **55 additional works**.
+- **Dec 3, 2026** · Updated to [v2](https://arxiv.org/abs/2610.20442v2) which covers [**55 additional works**](data/papers.yaml).
 - **Oct 14, 2026** · Released the [survey](https://arxiv.org/abs/2610.20442v1).
 
 ## Overview
