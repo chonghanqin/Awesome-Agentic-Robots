@@ -5,7 +5,7 @@
   <a href="https://github.com/chonghanqin/Awesome-Agentic-Robots/stargazers"><img src="https://img.shields.io/github/stars/chonghanqin/Awesome-Agentic-Robots?style=flat&amp;label=Stars&amp;color=0969da" alt="GitHub stars"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License"></a>
   <a href="https://arxiv.org/abs/2610.20442"><img src="https://img.shields.io/badge/arXiv-2610.20442-b31b1b.svg?logo=arxiv" alt="arXiv:2610.20442"></a>
-  <a href="https://huggingface.co/papers/2610.20442"><img src="https://img.shields.io/badge/Hugging%20Face-Daily%20Papers-FFD21E?logo=huggingface&amp;logoColor=000" alt="Hugging Face Daily Papers"></a>
+  <a href="https://huggingface.co/papers/2610.20442"><img src="https://img.shields.io/badge/Hugging%20Face-Daily%20Papers-FFD21E?logo=huggingface" alt="Hugging Face Daily Papers"></a>
 </p>
 
 <p align="center">
@@ -25,6 +25,11 @@
   <a href="assets/figures/mountain.png"><img src="https://raw.githubusercontent.com/chonghanqin/Awesome-Agentic-Robots/main/assets/figures/mountain.webp?v=6d877693246e" alt="From robot policies to agentic robots" width="100%"></a>
 </p>
 <p align="center"><sub>From task-specific robot policies to agentic robots.</sub></p>
+
+## News
+
+- **Dec 3, 2026** · Updated to [v2](https://arxiv.org/abs/2610.20442v2) which covers **55 additional works**.
+- **Oct 14, 2026** · Released the [survey](https://arxiv.org/abs/2610.20442v1).
 
 ## Overview
 
