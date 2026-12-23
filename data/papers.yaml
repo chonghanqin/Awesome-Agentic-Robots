@@ -1,4 +1,4 @@
-checked_on: '2026-11-30'
+checked_on: '2026-12-23'
 papers:
 - id: adaptation_ax_2212_07398
   added_in: v1
@@ -4419,6 +4419,168 @@ papers:
     - https://arxiv.org/list/cs.RO/recent?skip=0&show=2000
     - https://real2worlds2real.github.io/
     - https://github.com/real2worlds2real/real2worlds2real
+- id: survey_ax_2611_38632
+  added_in: v3
+  title: 'Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision'
+  categories:
+  - harness.monitoring_and_recovery
+  paper: https://arxiv.org/abs/2611.38632v1
+  code: null
+  publication:
+    first_public: '2026-11-28'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2611.38632v1
+- id: survey_ax_2611_41797
+  added_in: v3
+  title: 'RoMA: VLM as Universal Robot Policy via Environment Scaling'
+  categories:
+  - environment.task_generation
+  - model.robot_control
+  paper: https://arxiv.org/abs/2611.41797v1
+  code: https://github.com/vlm-as-policy/RoMA
+  publication:
+    first_public: '2026-11-30'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2611.41797v1
+    - https://github.com/vlm-as-policy/RoMA
+- id: survey_ax_2612_06021
+  added_in: v3
+  title: 'Fast-RUA: Post-Training a Real-Time Robot-Use Agent'
+  categories:
+  - model.training
+  paper: https://arxiv.org/abs/2612.06021v3
+  code: https://github.com/roboterax/Fast-RUA
+  publication:
+    first_public: '2026-12-03'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2612.06021v1
+    - https://arxiv.org/abs/2612.06021v3
+    - https://github.com/roboterax/Fast-RUA
+- id: survey_ax_2612_06252
+  added_in: v3
+  title: 'Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates'
+  categories:
+  - data.collection
+  - model.training
+  paper: https://arxiv.org/abs/2612.06252v2
+  code: https://github.com/YolandaXZhu/agentic-data-curation
+  publication:
+    first_public: '2026-12-03'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2612.06252v1
+    - https://arxiv.org/abs/2612.06252v2
+    - https://github.com/YolandaXZhu/agentic-data-curation
+- id: survey_ax_2612_10501
+  added_in: v3
+  title: 'e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents'
+  categories:
+  - environment.benchmarking
+  - harness.infrastructure
+  paper: https://arxiv.org/abs/2612.10501v1
+  code: https://github.com/roboquiz/roboquiz
+  publication:
+    first_public: '2026-12-07'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2612.10501v1
+    - https://github.com/roboquiz/roboquiz
+- id: survey_ax_2612_13193
+  added_in: v3
+  title: 'Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents'
+  categories:
+  - harness.skills
+  - harness.infrastructure
+  paper: https://arxiv.org/abs/2612.13193v1
+  code: null
+  publication:
+    first_public: '2026-12-08'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2612.13193v1
+- id: survey_ax_2612_15470
+  added_in: v3
+  title: 'Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use'
+  categories:
+  - model.training
+  paper: https://arxiv.org/abs/2612.15470v1
+  code: null
+  publication:
+    first_public: '2026-12-09'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2612.15470v1
+- id: survey_ax_2612_17172
+  added_in: v3
+  title: 'PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent'
+  categories:
+  - model.robot_control
+  - model.training
+  paper: https://arxiv.org/abs/2612.17172v1
+  code: https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder
+  publication:
+    first_public: '2026-12-10'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2612.17172v1
+    - https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder
+- id: survey_ax_2612_18627
+  added_in: v3
+  title: 'Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces'
+  categories:
+  - harness.infrastructure
+  - model.robot_control
+  paper: https://arxiv.org/abs/2612.18627v2
+  code: https://github.com/RLinf/RPent
+  publication:
+    first_public: '2026-12-11'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2612.18627v1
+    - https://arxiv.org/abs/2612.18627v2
+    - https://github.com/RLinf/RPent
+- id: survey_ax_2612_21840
+  added_in: v3
+  title: 'Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents'
+  categories:
+  - model.training
+  paper: https://arxiv.org/abs/2612.21840v1
+  code: https://github.com/Littleor/TurboRUA
+  publication:
+    first_public: '2026-12-14'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2612.21840v1
+    - https://github.com/Littleor/TurboRUA
+- id: survey_ax_2612_22941
+  added_in: v3
+  title: Scaling Native Robot Use in Foundation Models from Pre-Training to Real-Time Deployment
+  categories:
+  - model.robot_control
+  - model.training
+  paper: https://arxiv.org/abs/2612.22941v2
+  code: https://github.com/manyuan97/spar
+  publication:
+    first_public: '2026-12-14'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2612.22941v1
+    - https://arxiv.org/abs/2612.22941v2
+    - https://github.com/manyuan97/spar
 tables:
 - key: model.training
   domain: Model
