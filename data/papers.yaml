@@ -4581,6 +4581,21 @@ papers:
     - https://arxiv.org/abs/2612.22941v1
     - https://arxiv.org/abs/2612.22941v2
     - https://github.com/manyuan97/spar
+- id: survey_ax_2612_35146
+  added_in: v3
+  title: 'Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents'
+  categories:
+  - model.training
+  - model.robot_control
+  paper: https://arxiv.org/abs/2612.35146
+  code: https://github.com/bennidict23/Datum-4B
+  publication:
+    first_public: '2026-12-21'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2612.35146
+    - https://github.com/bennidict23/Datum-4B
 tables:
 - key: model.training
   domain: Model
