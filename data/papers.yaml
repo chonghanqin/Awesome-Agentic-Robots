@@ -1,4 +1,4 @@
-checked_on: '2026-12-23'
+checked_on: '2026-12-29'
 papers:
 - id: adaptation_ax_2212_07398
   added_in: v1
@@ -4596,6 +4596,21 @@ papers:
     sources:
     - https://arxiv.org/abs/2612.35146
     - https://github.com/bennidict23/Datum-4B
+- id: survey_ax_2612_31345
+  added_in: v3
+  title: 'AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning'
+  categories:
+  - model.training
+  - harness.monitoring_and_recovery
+  paper: https://arxiv.org/abs/2612.31345
+  code: https://github.com/ruili3/auro-rua
+  publication:
+    first_public: '2026-12-18'
+    venue: arXiv
+    venue_year: 2026
+    sources:
+    - https://arxiv.org/abs/2612.31345
+    - https://github.com/ruili3/auro-rua
 tables:
 - key: model.training
   domain: Model
